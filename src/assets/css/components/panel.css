@@ -61,8 +61,9 @@
   }
 
   &:focus-visible {
-    outline: 2px solid var(--primaryColor);
-    outline-offset: -2px;
+    outline: var(--focus-ring);
+    outline-offset: -4px;
+    box-shadow: var(--focus-ring-edge);
   }
 }
 
@@ -91,6 +92,13 @@
 
   &::-webkit-scrollbar {
     display: none;
+  }
+
+  /* Focusbaar als de tekst kan scrollen (tabindex via het script) */
+  &:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: -4px;
+    box-shadow: var(--focus-ring-edge);
   }
 }
 

@@ -20,6 +20,10 @@
   --overlayBg: rgb(20 20 20 / 0.6);
   --hoverFallbackColor: #c4c4c4;
 
+  /* Focusring op foto's: wit met een donkere rand, zichtbaar op lichte én donkere achtergronden */
+  --focus-ring: 2px solid #fff;
+  --focus-ring-edge: inset 0 0 0 2px rgb(0 0 0 / 0.75);
+
   /* Fonts */
   --font-base: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-display: Bahnschrift, "DIN Alternate", "DIN Next", "Segoe UI", system-ui, sans-serif;

@@ -17,6 +17,7 @@ function initAccordion(accordion) {
   const panels = [...accordion.querySelectorAll(".js-panel")];
   const filter = document.querySelector(".js-filter");
   const filterButtons = [...document.querySelectorAll(".js-filter-btn")];
+  const filterStatus = document.querySelector(".js-filter-status");
   const scrollPrev = document.querySelector(".js-scroll-prev");
   const scrollNext = document.querySelector(".js-scroll-next");
   const mobile = window.matchMedia(MOBILE_QUERY);
@@ -94,11 +95,21 @@ function initAccordion(accordion) {
     );
   }
 
+  function announceFilter(category) {
+    if (!filterStatus) return;
+    const count = panels.filter((panel) => !panel.hidden && !isContact(panel)).length;
+    const noun = count === 1 ? "project" : "projecten";
+    const button = filterButtons.find((item) => item.dataset.filter === category);
+    filterStatus.textContent =
+      category === ALL ? `Alle ${count} ${noun}` : `${count} ${noun} in ${button?.textContent.trim()}`;
+  }
+
   function applyFilter(category) {
     panels.forEach((panel) => {
       panel.hidden = !matches(panel, category);
     });
     setPressed(category);
+    announceFilter(category);
 
     let index = current;
     if (category !== ALL || panels[current].hidden) {
@@ -135,6 +146,11 @@ function initAccordion(accordion) {
     const remaining = content.scrollHeight - content.clientHeight - content.scrollTop;
     content.classList.toggle("-can-scroll-down", remaining > 4);
     content.classList.toggle("-can-scroll-up", content.scrollTop > 4);
+
+    // Scrollbare tekst moet met het toetsenbord bereikbaar zijn (Safari doet dat niet vanzelf)
+    const scrollable = !mobile.matches && content.scrollHeight > content.clientHeight + 1;
+    if (scrollable) content.setAttribute("tabindex", "0");
+    else content.removeAttribute("tabindex");
   }
 
   function updateAllContentScroll() {

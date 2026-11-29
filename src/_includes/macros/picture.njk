@@ -5,12 +5,13 @@
   class:   klasse op <picture>
   sizes:   sizes-attribuut
   loading: "lazy" of "eager"
+  priority: true voor de belangrijkste afbeelding van het eerste scherm (fetchpriority="high")
 #}
-{% macro picture(image, alt, class, sizes, loading) %}
+{% macro picture(image, alt, class, sizes, loading, priority) %}
 <picture class="{{ class }}">
   {%- for source in image.sources %}
   <source type="{{ source.type }}" srcset="{{ source.srcset }}" sizes="{{ sizes }}">
   {%- endfor %}
-  <img src="{{ image.src }}" width="{{ image.width }}" height="{{ image.height }}" alt="{{ alt }}" loading="{{ loading or 'lazy' }}" decoding="async">
+  <img src="{{ image.src }}" width="{{ image.width }}" height="{{ image.height }}" alt="{{ alt }}" loading="{{ loading or 'lazy' }}" decoding="async"{% if priority %} fetchpriority="high"{% endif %}>
 </picture>
 {% endmacro %}

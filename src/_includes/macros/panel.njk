@@ -15,12 +15,12 @@
 <section
   class="c-panel js-panel{% if data.isContact %} -contact{% endif %}"
   id="{{ id }}"
-  aria-labelledby="{{ id }}-toggle"
   data-categories="{{ data.categories | join(' ') if data.categories else '' }}"
   style="--panel-index: {{ index }};{% if data.categories %} --category-color: {{ (data.categories[0] | category).color }};{% endif %}{% if data.coverPosition %} --cover-position: {{ data.coverPosition }};{% endif %}"
 >
   {%- if data.coverImage %}
-  {{ picture(data.coverImage, "", "c-panel__cover", "100vw", "eager" if index < 4 else "lazy") }}
+  {#- sizes 100vw klopt: de foto vult de volle hoogte, dus ook een smalle strook heeft een brede bron nodig #}
+  {{ picture(data.coverImage, "", "c-panel__cover", "100vw", "eager" if index < 4 else "lazy", index == 0) }}
   {%- endif %}
   <h2 class="c-panel__heading">
     <button type="button" class="c-panel__toggle js-panel-toggle" id="{{ id }}-toggle" aria-expanded="false" aria-controls="{{ id }}-content">
@@ -31,7 +31,8 @@
       <span class="c-panel__chevron" aria-hidden="true"></span>
     </button>
   </h2>
-  <div class="c-panel__content js-panel-content" id="{{ id }}-content">
+  {#- role="group" + naam: als de tekst kan scrollen maakt het script dit vak focusbaar (tabindex) #}
+  <div class="c-panel__content js-panel-content" id="{{ id }}-content" role="group" aria-labelledby="{{ id }}-toggle">
     <div class="c-panel__inner{% if hasSlides %} -has-carousel{% endif %}">
       {%- if hasSlides %}
       {{ carousel(id, data.title, data.slides, data.slideImages, data.carouselMaxRatio) }}
