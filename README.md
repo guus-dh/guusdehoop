@@ -7,9 +7,9 @@ daar automatisch de website van.
 Alles in deze handleiding kun je doen op **github.com**, in je browser. Je hoeft
 niets te installeren.
 
-> **Let op:** de site wordt nog niet automatisch gepubliceerd. Zodra dat is
-> ingesteld, bouwt GitHub de site na elke wijziging opnieuw en staat je wijziging
-> binnen een paar minuten online.
+De site staat online op **https://doriend.github.io/guus/**. Na elke wijziging
+bouwt GitHub de site automatisch opnieuw; binnen een paar minuten staat je
+wijziging online.
 
 ---
 
@@ -55,7 +55,15 @@ Al het andere (de opmaak en de werking van de site) hoef je niet aan te raken.
    `Tekst waterkabinet aangepast`.
 6. Laat *Commit directly to the main branch* aangevinkt en klik op **Commit changes**.
 
-Klaar. Ging er iets mis? Kijk bij [11. Er gaat iets mis](#11-er-gaat-iets-mis-foutmeldingen).
+Klaar. GitHub bouwt de site nu opnieuw. Of dat gelukt is, zie je bij je wijziging
+(bijvoorbeeld op de voorpagina van de repository of in het tabblad **Actions**):
+
+- 🟡 gele stip: bezig, wacht een paar minuten
+- ✅ groen vinkje: gelukt, je wijziging staat online
+- ❌ rood kruisje: er ging iets mis, zie [11. Er gaat iets mis](#11-er-gaat-iets-mis-foutmeldingen)
+
+Zie je je wijziging na het groene vinkje nog niet? Ververs de pagina zonder
+bewaarde versie: **Cmd + Shift + R** (Mac) of **Ctrl + Shift + R** (Windows).
 
 ---
 
