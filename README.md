@@ -405,3 +405,7 @@ npm run build    # bouwt de site naar _site/
   `main`. Zet in de repository bij **Settings → Pages → Build and deployment** de
   *Source* op **GitHub Actions**. Een eigen domein stel je daar ook in
   (*Custom domain*); een `CNAME`-bestand is bij publiceren via Actions niet nodig.
+- Zolang de site op `doriend.github.io/guus/` staat, zet de workflow
+  `ELEVENTY_PATH_PREFIX: /guus/`. Eleventy (`HtmlBasePlugin`) zet dan `/guus/` voor alle
+  interne links. **Haal die regel uit de workflow weg zodra het eigen domein werkt**,
+  anders verwijzen CSS en foto's naar een map die niet bestaat.
