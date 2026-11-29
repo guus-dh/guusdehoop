@@ -26,6 +26,7 @@ export default function (eleventyConfig) {
   // CSS en JS ongewijzigd kopiëren; afbeeldingen worden door eleventy-img verwerkt
   eleventyConfig.addPassthroughCopy("src/assets/css");
   eleventyConfig.addPassthroughCopy("src/assets/js");
+  eleventyConfig.addPassthroughCopy("src/favicon.svg");
   eleventyConfig.addWatchTarget("src/assets/");
   eleventyConfig.addWatchTarget("lib/");
 
