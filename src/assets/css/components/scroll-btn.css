@@ -1,0 +1,60 @@
+/* Pijlen links en rechts om horizontaal te scrollen (alleen desktop). Het script zet .-visible. */
+.c-scroll-btn {
+  display: none;
+}
+
+@media (width >= 641px) {
+  .c-scroll-btn {
+    all: unset;
+    position: fixed;
+    inset-block-start: 50%;
+    translate: 0 -50%;
+    z-index: 15;
+    display: grid;
+    place-items: center;
+    width: 4.4rem;
+    height: 8rem;
+    color: #fff;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+
+    &[hidden] {
+      display: none;
+    }
+
+    &.-visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    &.-prev {
+      inset-inline-start: 0.4rem;
+    }
+
+    &.-next {
+      inset-inline-end: 0.4rem;
+    }
+
+    & svg {
+      filter: drop-shadow(0 0 1.5px rgb(0 0 0 / 0.5));
+    }
+
+    &:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: -2px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .c-scroll-btn {
+    transition: opacity 0.25s, visibility 0.25s;
+  }
+}
+
+@media print {
+  .c-scroll-btn {
+    display: none;
+  }
+}

@@ -1,0 +1,192 @@
+/*
+  Fotocarrousel. Waarden uit de template: --max-ratio, en per dia --ratio.
+  Het script zet --offset (som van de verhoudingen vóór de huidige foto) en --current-ratio.
+  Zonder JavaScript: een horizontaal scrollbare fotostrook met alle bijschriften onder elkaar.
+*/
+.c-carousel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4.4rem;
+  width: 100%;
+}
+
+.c-carousel__frame {
+  position: relative;
+  width: 100%;
+  height: var(--carousel-height);
+  overflow-x: auto;
+  outline-offset: 3px;
+}
+
+.c-carousel__track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.c-carousel__slide {
+  flex: 0 0 auto;
+  width: calc(var(--carousel-height) * var(--ratio));
+  height: 100%;
+}
+
+.c-carousel__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  & img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.c-carousel__nav {
+  display: none;
+}
+
+.c-carousel__captions {
+  width: var(--text-width, 100%);
+}
+
+.c-carousel__caption-title {
+  margin: 0 0 1em;
+}
+
+/* Met JavaScript */
+.-enhanced {
+  & .c-carousel__frame {
+    width: calc(var(--carousel-height) * var(--current-ratio, var(--max-ratio)));
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  & .c-carousel__track {
+    transform: translateX(calc(var(--carousel-height) * var(--offset, 0) * -1));
+  }
+
+  /* Aanraakschermen en mobiel: zichtbare pijlen */
+  & .c-carousel__nav {
+    all: unset;
+    position: absolute;
+    inset-block-start: 50%;
+    translate: 0 -50%;
+    display: block;
+    width: 4rem;
+    height: 8rem;
+    cursor: pointer;
+    background: no-repeat center / 2.5rem 4.3rem;
+
+    &.-prev {
+      inset-inline-start: 2px;
+      background-image: var(--icon-chevron-prev);
+    }
+
+    &.-next {
+      inset-inline-end: 2px;
+      background-image: var(--icon-chevron-next);
+    }
+
+    &:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: -3px;
+    }
+  }
+
+  & .c-carousel__captions {
+    display: grid;
+  }
+
+  & .c-carousel__caption {
+    grid-area: 1 / 1;
+    opacity: 0;
+    visibility: hidden;
+
+    &.-active {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+}
+
+/* Desktop met muis: onzichtbare linker- en rechterhelft met pijlcursor */
+@media (width >= 641px) and (hover: hover) {
+  .-enhanced .c-carousel__nav {
+    inset-block: 0;
+    translate: none;
+    width: 50%;
+    height: auto;
+
+    &.-prev,
+    &.-next {
+      background-image: none;
+    }
+
+    &.-prev {
+      cursor: var(--cursor-prev);
+    }
+
+    &.-next {
+      cursor: var(--cursor-next);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .-enhanced {
+    & .c-carousel__frame {
+      transition: width var(--duration-slide) var(--ease);
+    }
+
+    & .c-carousel__track {
+      transition: transform var(--duration-slide) var(--ease);
+    }
+
+    & .c-carousel__caption {
+      transition: opacity 0.35s, visibility 0.35s;
+    }
+  }
+}
+
+@media print {
+  .c-carousel__nav,
+  .-enhanced .c-carousel__nav {
+    display: none;
+  }
+
+  .c-carousel__frame,
+  .-enhanced .c-carousel__frame {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .c-carousel__track,
+  .-enhanced .c-carousel__track {
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: auto;
+    transform: none;
+  }
+
+  .c-carousel__slide {
+    width: 30%;
+    height: auto;
+  }
+
+  .c-carousel__captions,
+  .-enhanced .c-carousel__captions {
+    display: block;
+  }
+
+  .c-carousel__caption,
+  .-enhanced .c-carousel__caption {
+    opacity: 1;
+    visibility: visible;
+  }
+}

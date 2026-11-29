@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+permalink: /
+---
+{% from "macros/panel.njk" import panel %}
+<h1 class="sr-only">{{ site.title }}</h1>
+{% include "partials/brand.njk" %}
+{% include "partials/filter.njk" %}
+{% include "partials/scroll-buttons.njk" %}
+<main id="main-content" class="c-accordion js-accordion" style="--panel-count: {{ collections.orderedProjects.length + 1 }}">
+  {{ panel(collections.contact[0], 0) }}
+  {%- for project in collections.orderedProjects %}
+  {{ panel(project, loop.index) }}
+  {%- endfor %}
+</main>

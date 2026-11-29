@@ -1,0 +1,64 @@
+/* Basisopmaak van HTML-elementen en tekst-helpers (t-). */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%; /* 1rem = 10px, en respecteert de lettergrootte die de bezoeker zelf instelt */
+  padding-block: env(safe-area-inset-top, 0) env(safe-area-inset-bottom, 0);
+  background: var(--bodyBg);
+}
+
+body {
+  margin: 0;
+  background: var(--bodyBg);
+  color: var(--typographyColor);
+  font-family: var(--font-base);
+  font-size: 1.6rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+
+/* Lopende tekst in een paneel */
+.t-text {
+  font-family: var(--font-display);
+  font-size: 1.52rem;
+  line-height: 1.65;
+  color: var(--typographyColorMuted);
+
+  /* Breedte komt van --text-width in panel.css */
+  & p {
+    margin: 0 0 1em;
+  }
+
+  & a {
+    color: var(--typographyColor);
+    text-decoration: underline;
+    text-underline-offset: 0.3rem;
+  }
+}
+
+@media print {
+  html,
+  body {
+    background: #fff;
+    color: #000;
+  }
+}

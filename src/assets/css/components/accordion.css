@@ -1,0 +1,43 @@
+/*
+  De accordeon met alle panelen.
+  Zonder JavaScript en op mobiel: panelen onder elkaar.
+  Desktop met JavaScript (.-enhanced op <html>): panelen naast elkaar, de pagina scrolt horizontaal.
+  --panel-count komt uit de template, --visible-count zet het script (na filteren).
+*/
+.c-accordion {
+  display: block;
+  padding-block-start: 6rem; /* ruimte voor het logo */
+}
+
+@media (width >= 641px) {
+  :root.-enhanced {
+    height: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    & body {
+      height: 100%;
+    }
+
+    & .c-accordion {
+      display: flex;
+      height: 100%;
+      width: max(
+        100%,
+        calc((var(--visible-count, var(--panel-count)) + 1) * var(--panel-width) + var(--panel-open-min))
+      );
+      padding-block-start: 0;
+    }
+  }
+}
+
+@media print {
+  .c-accordion {
+    padding: 0;
+  }
+}

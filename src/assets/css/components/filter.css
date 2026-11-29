@@ -1,0 +1,82 @@
+/*
+  Filter op categorie. Mobiel: balk onderaan; desktop: rechtsboven.
+  Per knop --category-color uit de template. Het script toont de filter en zet aria-pressed.
+*/
+.c-filter {
+  position: fixed;
+  inset-inline: 1.2rem;
+  inset-block-end: calc(1.2rem + env(safe-area-inset-bottom, 0px));
+  z-index: 20;
+  height: 3.6rem;
+  padding: 0.4rem 0.6rem;
+  background: var(--overlayBg);
+  backdrop-filter: blur(6px);
+  font-family: var(--font-display);
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.c-filter__list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.2rem;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.c-filter__btn {
+  all: unset;
+  padding: 0.4rem 0.9rem;
+  border-block-end: 2px solid transparent;
+  color: #fff;
+  font-size: 1.31rem;
+  opacity: 0.6;
+  cursor: pointer;
+
+  &:hover,
+  &[aria-pressed="true"] {
+    opacity: 1;
+    color: var(--category-color, #fff);
+    border-block-end-color: var(--category-color, #fff);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+  }
+}
+
+/* Ruimte onder de pagina zodat de filterbalk niets bedekt */
+@media (width <= 640px) {
+  .-enhanced body {
+    padding-block-end: 6.4rem;
+  }
+}
+
+@media (width >= 641px) {
+  .c-filter {
+    inset-block: calc(1.2rem + env(safe-area-inset-top, 0px)) auto;
+    inset-inline: auto 1.2rem;
+  }
+
+  .c-filter__list {
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .c-filter__btn {
+    transition: opacity 0.2s, color 0.2s, border-color 0.2s;
+  }
+}
+
+@media print {
+  .c-filter {
+    display: none;
+  }
+}

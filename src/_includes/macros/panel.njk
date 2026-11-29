@@ -1,0 +1,50 @@
+{#
+  Eén paneel in de accordeon: het contactpaneel of een project.
+  item:  een item uit collections.contact of collections.orderedProjects
+  index: positie op de pagina (contact = 0)
+#}
+{% from "macros/picture.njk" import picture %}
+{% from "macros/tags.njk" import tags %}
+{% from "macros/carousel.njk" import carousel %}
+
+{% macro panel(item, index) %}
+{%- set data = item.data %}
+{%- set id = "contact" if data.isContact else data.slug %}
+{%- set hasSlides = data.slides and data.slides.length %}
+{%- set text = item.content | trim %}
+<section
+  class="c-panel js-panel{% if data.isContact %} -contact{% endif %}"
+  id="{{ id }}"
+  aria-labelledby="{{ id }}-toggle"
+  data-categories="{{ data.categories | join(' ') if data.categories else '' }}"
+  style="--panel-index: {{ index }};{% if data.categories %} --category-color: {{ (data.categories[0] | category).color }};{% endif %}{% if data.coverPosition %} --cover-position: {{ data.coverPosition }};{% endif %}"
+>
+  {%- if data.coverImage %}
+  {{ picture(data.coverImage, "", "c-panel__cover", "100vw", "eager" if index < 4 else "lazy") }}
+  {%- endif %}
+  <h2 class="c-panel__heading">
+    <button type="button" class="c-panel__toggle js-panel-toggle" id="{{ id }}-toggle" aria-expanded="false" aria-controls="{{ id }}-content">
+      <span class="c-panel__title">{{ data.title }}</span>
+      {%- if data.categories %}
+      {{ tags(data.categories) }}
+      {%- endif %}
+      <span class="c-panel__chevron" aria-hidden="true"></span>
+    </button>
+  </h2>
+  <div class="c-panel__content js-panel-content" id="{{ id }}-content">
+    <div class="c-panel__inner{% if hasSlides %} -has-carousel{% endif %}">
+      {%- if hasSlides %}
+      {{ carousel(id, data.title, data.slides, data.slideImages, data.carouselMaxRatio) }}
+      {%- endif %}
+      {%- if text %}
+      <div class="c-panel__text t-text"{% if data.lang %} lang="{{ data.lang }}"{% endif %}>
+        {%- if not data.isContact %}
+        <p class="c-panel__text-title" aria-hidden="true">{{ data.title }}</p>
+        {%- endif %}
+        {{ text | safe }}
+      </div>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{% endmacro %}

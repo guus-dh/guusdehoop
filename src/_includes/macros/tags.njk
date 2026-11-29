@@ -1,0 +1,15 @@
+{# Categorie-labels en gekleurde stippen in de kop van een paneel. #}
+{% macro tags(categories) %}
+<span class="c-tags">
+  <span class="c-tags__labels">
+    {%- for slug in categories %}
+    <span class="c-tags__label">{{ (slug | category).label }}</span>
+    {%- endfor %}
+  </span>
+  <span class="c-tags__dots" aria-hidden="true">
+    {%- for slug in categories %}
+    <span class="c-tags__dot" style="--category-color: {{ (slug | category).color }}"></span>
+    {%- endfor %}
+  </span>
+</span>
+{% endmacro %}

@@ -1,0 +1,28 @@
+/* Hulpklassen. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sr-only-focusable:focus-visible {
+  position: fixed;
+  inset-block-start: 1.2rem;
+  inset-inline-start: 1.2rem;
+  z-index: 100;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 1rem 1.4rem;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+  background: #000;
+  color: #fff;
+}

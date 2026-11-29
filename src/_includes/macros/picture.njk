@@ -1,0 +1,16 @@
+{#
+  Responsieve afbeelding uit lib/images.js.
+  image:   object met sources, src, width, height
+  alt:     beschrijving ("" voor decoratief)
+  class:   klasse op <picture>
+  sizes:   sizes-attribuut
+  loading: "lazy" of "eager"
+#}
+{% macro picture(image, alt, class, sizes, loading) %}
+<picture class="{{ class }}">
+  {%- for source in image.sources %}
+  <source type="{{ source.type }}" srcset="{{ source.srcset }}" sizes="{{ sizes }}">
+  {%- endfor %}
+  <img src="{{ image.src }}" width="{{ image.width }}" height="{{ image.height }}" alt="{{ alt }}" loading="{{ loading or 'lazy' }}" decoding="async">
+</picture>
+{% endmacro %}

@@ -1,0 +1,13 @@
+{# Werkt alleen met JavaScript; het script haalt `hidden` weg. #}
+<nav class="c-filter js-filter" aria-label="Filter op soort project" hidden>
+  <ul class="c-filter__list" role="list">
+    <li>
+      <button type="button" class="c-filter__btn js-filter-btn" data-filter="all" aria-pressed="true">{{ site.filterAll }}</button>
+    </li>
+    {%- for category in projectCategories %}
+    <li>
+      <button type="button" class="c-filter__btn js-filter-btn" data-filter="{{ category.slug }}" aria-pressed="false" style="--category-color: {{ category.color }}">{{ category.label }}</button>
+    </li>
+    {%- endfor %}
+  </ul>
+</nav>

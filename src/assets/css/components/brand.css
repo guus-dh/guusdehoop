@@ -1,0 +1,37 @@
+/* Naam linksboven, linkt naar het contactpaneel. */
+.c-brand {
+  position: absolute;
+  inset-block-start: 1.2rem;
+  inset-inline-start: 1.2rem;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  height: 3.6rem;
+  padding-inline: 1.2rem;
+  border: 2px solid #fff;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.52rem;
+  text-decoration: none;
+
+  &:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+  }
+}
+
+@media (width >= 641px) {
+  .-enhanced .c-brand {
+    position: fixed;
+    inset-block-start: calc(1.2rem + env(safe-area-inset-top, 0px));
+  }
+}
+
+@media print {
+  .c-brand {
+    position: static;
+    display: inline-flex;
+    color: #000;
+    border-color: #000;
+  }
+}

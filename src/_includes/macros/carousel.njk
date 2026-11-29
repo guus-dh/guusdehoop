@@ -1,0 +1,46 @@
+{#
+  Fotocarrousel.
+  id:       uniek voorvoegsel (de slug van het project)
+  label:    naam van het project, voor screenreaders
+  slides:   de slides uit de front matter (image, alt, title, text)
+  images:   de verwerkte afbeeldingen (zelfde volgorde)
+  maxRatio: breedste verhouding, bepaalt de vaste breedte van de carrousel
+#}
+{% from "macros/picture.njk" import picture %}
+
+{% macro carousel(id, label, slides, images, maxRatio) %}
+{%- set hasCaptions = (slides | selectattr("title") | length) or (slides | selectattr("text") | length) %}
+<div class="c-carousel js-carousel" style="--max-ratio: {{ maxRatio }}">
+  <div class="c-carousel__frame js-carousel-frame" role="region" aria-roledescription="carrousel" aria-label="Foto's bij {{ label }}" tabindex="0">
+    <ul class="c-carousel__track js-carousel-track" id="{{ id }}-track" role="list">
+      {%- for slide in slides %}
+      {%- set image = images[loop.index0] %}
+      <li class="c-carousel__slide js-carousel-slide" style="--ratio: {{ image.ratio }}" aria-roledescription="dia" aria-label="{{ loop.index }} van {{ slides.length }}">
+        {{ picture(image, slide.alt, "c-carousel__image", "(min-width: 641px) 60vw, 100vw", "lazy") }}
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- if slides.length > 1 %}
+    <button type="button" class="c-carousel__nav -prev js-carousel-prev" aria-controls="{{ id }}-track">
+      <span class="sr-only">Vorige foto</span>
+    </button>
+    <button type="button" class="c-carousel__nav -next js-carousel-next" aria-controls="{{ id }}-track">
+      <span class="sr-only">Volgende foto</span>
+    </button>
+    <p class="sr-only js-carousel-status" aria-live="polite"></p>
+    {%- endif %}
+  </div>
+  {%- if hasCaptions %}
+  <div class="c-carousel__captions t-text">
+    {%- for slide in slides %}
+    <div class="c-carousel__caption js-carousel-caption{% if loop.first %} -active{% endif %}">
+      {%- if slide.title %}
+      <h3 class="c-carousel__caption-title">{{ slide.title }}</h3>
+      {%- endif %}
+      {{ slide.text | markdown | safe }}
+    </div>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+</div>
+{% endmacro %}

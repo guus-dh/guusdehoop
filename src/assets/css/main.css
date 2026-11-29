@@ -1,0 +1,16 @@
+/*
+  Hoofdstylesheet: bepaalt de volgorde van de lagen en laadt de rest.
+  Latere lagen winnen van eerdere, dus specificiteit of !important is niet nodig.
+*/
+@layer settings, elements, objects, components, utilities;
+
+@import url("settings.css") layer(settings);
+@import url("elements.css") layer(elements);
+@import url("components/accordion.css") layer(components);
+@import url("components/panel.css") layer(components);
+@import url("components/tags.css") layer(components);
+@import url("components/carousel.css") layer(components);
+@import url("components/brand.css") layer(components);
+@import url("components/filter.css") layer(components);
+@import url("components/scroll-btn.css") layer(components);
+@import url("utilities.css") layer(utilities);

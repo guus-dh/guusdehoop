@@ -1,0 +1,6 @@
+[
+  { "slug": "ontwerp", "label": "ontwerp", "color": "#ff6a3d" },
+  { "slug": "onderzoek", "label": "onderzoek", "color": "#3cc8ff" },
+  { "slug": "podcast", "label": "podcast", "color": "#ffd23f" },
+  { "slug": "film", "label": "film", "color": "#ff4fa3" }
+]
