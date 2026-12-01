@@ -19,6 +19,7 @@
   --panelBorder: rgb(255 255 255 / 0.18);
   --overlayBg: rgb(20 20 20 / 0.6);
   --hoverFallbackColor: #c4c4c4;
+  --scrimColor: rgb(0 0 0 / 0.6); /* verloop achter de tekst (.c-panel.-scrim); 0.6 geeft ≥ 4.5:1 contrast, ook op wit */
 
   /* Focusring op foto's: wit met een donkere rand, zichtbaar op lichte én donkere achtergronden */
   --focus-ring: 2px solid #fff;
@@ -29,7 +30,8 @@
   --font-display: Bahnschrift, "DIN Alternate", "DIN Next", "Segoe UI", system-ui, sans-serif;
 
   /* Panelen */
-  --panel-width: clamp(3.4rem, calc((100vw - 56rem) / 15), 6.4rem); /* gesloten strook op desktop */
+  /* Gesloten strook op desktop, tevens de klikbare kop: minimaal 45px breed (WCAG-doelgrootte) */
+  --panel-width: clamp(4.5rem, calc((100vw - 56rem) / 15), 6.4rem);
   --panel-open-min: 56rem; /* minimale extra breedte van het open paneel */
   --panel-head-height: 6.4rem; /* kop op mobiel */
   --panel-top: 6.6rem; /* ruimte boven de inhoud voor logo en filter */
