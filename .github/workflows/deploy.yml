@@ -36,9 +36,9 @@ jobs:
       - name: Site bouwen
         run: npm run build
         env:
-          # De site staat nu in een submap: doriend.github.io/guus/
+          # De site staat nu in een submap: guus-dh.github.io/guusdehoop/
           # Haal deze regel weg zodra het eigen domein is ingesteld.
-          ELEVENTY_PATH_PREFIX: /guus/
+          ELEVENTY_PATH_PREFIX: /guusdehoop/
 
       - name: Site klaarzetten voor publicatie
         uses: actions/upload-pages-artifact@v5

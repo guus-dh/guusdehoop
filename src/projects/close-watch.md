@@ -1,7 +1,7 @@
 ---
 title: "close watch"
 categories: [ontwerp]
-cover: test/800.jpg
+cover: projects/image-4.jpg
 coverPosition: 75% center
 ---
 Sed veniam et irure incididunt nisi pariatur eiusmod et esse irure reprehenderit irure. Ea commodo nulla sed labore labore in do voluptate enim duis commodo labore ad duis laboris. Dolor esse tempor reprehenderit velit enim ea aliquip sit velit magna. Ea enim esse sit lorem consectetur labore incididunt incididunt ea magna ut eiusmod. Incididunt minim tempor exercitation aliquip ipsum veniam tempor elit esse eiusmod pariatur.

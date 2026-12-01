@@ -1,7 +1,7 @@
 ---
 title: "stad als spons"
 categories: [onderzoek]
-cover: test/900.png
+cover: projects/image-8.jpg
 coverPosition: 45% 60%
 ---
 Et reprehenderit quis incididunt incididunt consectetur cillum fugiat enim magna dolor ullamco in nostrud labore. Sed in reprehenderit do lorem incididunt nisi velit incididunt sit lorem fugiat quis dolore. Ea ea amet nisi aute amet fugiat ad tempor in consequat dolor irure amet velit ipsum. Adipiscing elit ex lorem duis et reprehenderit aliquip ipsum nulla et nostrud veniam elit. Elit pariatur incididunt ex ad magna labore quis irure. In ut et incididunt tempor incididunt elit in nostrud velit ex ipsum fugiat magna reprehenderit ex.

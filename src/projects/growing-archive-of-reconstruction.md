@@ -1,7 +1,7 @@
 ---
 title: "growing archive of reconstruction"
 categories: [film]
-cover: test/600.jpg
+cover: projects/image-6.png
 coverPosition: 40% center
 ---
 Nostrud in reprehenderit et nisi dolor duis magna veniam fugiat. Dolore elit irure nisi nisi velit incididunt reprehenderit sit reprehenderit. Do sit dolore enim amet pariatur enim elit commodo aute in irure fugiat incididunt tempor. Irure magna in laboris nulla elit commodo ullamco adipiscing pariatur magna amet in lorem fugiat.

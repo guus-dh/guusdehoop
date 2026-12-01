@@ -1,7 +1,7 @@
 ---
 title: "waterkabinet"
 categories: [onderzoek, ontwerp]
-cover: test/900-1.png
+cover: projects/image-5.jpg
 coverPosition: 60% center
 ---
 Et ad quis et voluptate ea lorem nulla lorem in. Consequat exercitation veniam ad magna velit ut in aliqua nisi do fugiat lorem in. Labore lorem irure enim consectetur labore et ut nostrud cillum esse in. Aliqua sed ut eiusmod elit reprehenderit in voluptate pariatur reprehenderit ea labore.

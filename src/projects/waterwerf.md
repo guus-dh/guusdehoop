@@ -1,7 +1,7 @@
 ---
 title: "waterwerf"
 categories: [ontwerp, film]
-cover: test/800.jpg
+cover: projects/image-8.jpg
 coverPosition: center
 ---
 Cillum ea quis lorem dolor sed magna aliquip velit exercitation adipiscing in enim incididunt elit do. Laboris velit incididunt ad ad sed aliquip exercitation ut fugiat et. Reprehenderit velit pariatur dolor aute in ipsum consequat fugiat aute duis commodo nulla pariatur. Ullamco minim dolor irure ex ipsum incididunt velit ex amet velit pariatur quis nulla minim. Adipiscing duis ex eiusmod consequat incididunt consequat cillum ex velit sit consequat.

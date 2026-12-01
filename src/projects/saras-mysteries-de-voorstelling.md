@@ -1,7 +1,7 @@
 ---
 title: "sara's mysteries de voorstelling"
 categories: [ontwerp, podcast]
-cover: test/900.png
+cover: projects/image-4.jpg
 coverPosition: center
 ---
 Exercitation laboris aute nisi ipsum labore ex aliqua adipiscing commodo amet. Labore consectetur cillum esse reprehenderit ad adipiscing consectetur ad ullamco tempor ad veniam dolor enim velit. Consequat consectetur esse fugiat velit consectetur dolor ea commodo ex. Nisi enim do laboris magna voluptate nisi irure amet fugiat consequat et. Consectetur in enim amet nostrud aliqua ullamco adipiscing eiusmod veniam velit laboris consectetur. Ut veniam fugiat adipiscing aliquip ad adipiscing ea ad dolor fugiat nisi nulla sit. Aliqua enim dolore aliquip commodo consequat veniam commodo commodo consectetur commodo irure.

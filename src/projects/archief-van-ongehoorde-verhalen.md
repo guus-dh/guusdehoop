@@ -1,7 +1,7 @@
 ---
 title: "archief van ongehoorde verhalen"
 categories: [podcast]
-cover: test/600-1.jpg
+cover: projects/image-4.jpg
 coverPosition: center
 ---
 Reprehenderit quis sed fugiat lorem ea nostrud minim amet ea. Ipsum elit ex veniam incididunt minim nostrud do aliqua ea esse nulla consectetur. Aliqua ullamco minim amet consequat laboris sit labore ullamco et. Cillum amet do magna adipiscing aute ex laboris tempor duis nostrud et consectetur.

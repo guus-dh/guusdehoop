@@ -1,7 +1,7 @@
 ---
 title: "ik wil je nog iets vragen"
 categories: [podcast]
-cover: test/800.jpg
+cover: projects/image-4.jpg
 coverPosition: 40% center
 ---
 Sit dolore ullamco nisi enim velit sit dolor incididunt. Nulla commodo velit exercitation incididunt duis labore consectetur ad adipiscing consectetur. Reprehenderit amet ut voluptate ipsum nisi duis veniam ea laboris irure. Consequat velit sed lorem enim nulla nisi labore aute elit sed enim ex consectetur dolore. Ad sed sed duis consectetur ex et nulla consectetur laboris irure cillum et magna sit. Nulla et sit pariatur incididunt aliqua quis adipiscing amet ullamco ad nostrud aute lorem aliqua esse. Irure ipsum nisi do nulla esse ipsum sit nulla laboris magna.

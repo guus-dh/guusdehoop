@@ -1,7 +1,7 @@
 ---
 title: "dori, dori, unda nos ta bai?"
 categories: [onderzoek, ontwerp]
-cover: test/800.jpg
+cover: projects/image-4.jpg
 coverPosition: center
 ---
 Aute aute aliqua tempor ipsum duis esse ea commodo incididunt. Nisi ea amet esse minim minim eiusmod et velit. Aute lorem enim eiusmod ex adipiscing ullamco velit veniam voluptate quis duis do aute cillum dolore. Velit et tempor do nulla fugiat tempor dolore laboris ea velit nisi. Tempor ullamco consequat dolor do tempor quis in incididunt lorem aliqua ut. Voluptate reprehenderit voluptate cillum lorem sed velit nisi dolore pariatur do consectetur pariatur aliquip minim. Amet duis nulla ut pariatur nisi incididunt velit fugiat veniam ea.

@@ -1,7 +1,7 @@
 ---
 title: "(t)huis"
 categories: [film]
-cover: test/600-1.png
+cover: projects/image-5.jpg
 coverPosition: 45% 60%
 ---
 Quis duis velit amet ut eiusmod dolore exercitation duis ipsum. Quis incididunt fugiat lorem dolore sed elit ut consequat elit fugiat. Esse voluptate eiusmod veniam duis ad velit ipsum ad consequat. Ipsum ullamco pariatur nostrud lorem ipsum esse elit veniam laboris elit quis tempor cillum veniam ullamco. Exercitation elit velit reprehenderit incididunt ex cillum quis cillum consequat ipsum ut sed dolore incididunt. Tempor et adipiscing ut in consectetur ea adipiscing aute eiusmod aliqua. Sit esse laboris enim ipsum adipiscing lorem dolor tempor.

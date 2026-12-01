@@ -1,7 +1,7 @@
 ---
 title: "de wijk als leeromgeving"
 categories: [podcast]
-cover: test/800.jpg
+cover: projects/image-4.jpg
 coverPosition: 75% center
 ---
 Sit commodo et dolor nulla nostrud veniam ipsum aute enim nisi nisi adipiscing. Quis irure consequat magna pariatur in reprehenderit nostrud nostrud enim. In fugiat amet esse nisi sit ut consequat voluptate nostrud adipiscing. Aute quis ullamco sed aliquip veniam amet ea lorem irure irure ut irure. Dolor sit consectetur elit minim do quis minim dolore magna ex do elit dolore dolore ipsum.

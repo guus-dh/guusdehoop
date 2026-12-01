@@ -1,7 +1,7 @@
 ---
 title: "mijn afrikaanderwijk"
 categories: [film]
-cover: test/600.jpg
+cover: projects/image-3.jpg
 coverPosition: center
 ---
 Esse nulla pariatur ipsum ex adipiscing in consectetur voluptate laboris nulla sed aliqua aliquip irure. Consectetur eiusmod ipsum esse laboris tempor veniam aliqua fugiat tempor. Tempor elit adipiscing eiusmod et duis amet quis laboris nisi. Ea duis elit labore commodo dolore elit nulla magna esse adipiscing.

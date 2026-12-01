@@ -1,7 +1,7 @@
 ---
 title: "hoe samen?!"
 categories: [onderzoek]
-cover: test/600-1.jpg
+cover: projects/image-5.jpg
 coverPosition: 50% center
 ---
 Incididunt aute dolore magna enim labore cillum et nisi cillum amet irure. Ex labore minim ullamco dolore ut quis laboris lorem ad elit do et ad aliqua et. Et aliqua adipiscing velit aute ex dolore elit duis consequat velit magna dolor do. Adipiscing nisi enim do duis labore ad ad tempor dolor.

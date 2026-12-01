@@ -1,7 +1,7 @@
 ---
 title: "de architect"
 categories: [onderzoek]
-cover: test/600.png
+cover: projects/image-5.jpg
 coverPosition: 40% center
 ---
 Enim ea ad eiusmod labore dolor aliquip ad labore consectetur velit ea veniam. Consectetur enim do reprehenderit minim commodo nulla ea fugiat eiusmod ex incididunt exercitation. Magna esse voluptate in ipsum pariatur reprehenderit incididunt adipiscing ullamco eiusmod commodo ipsum pariatur fugiat irure. Nulla dolore ipsum ipsum cillum aute veniam laboris fugiat fugiat elit nulla consequat labore. Nulla in esse ad aliqua nulla ut voluptate exercitation pariatur eiusmod. Reprehenderit ex aliqua voluptate exercitation aliquip ad pariatur dolore ad minim.

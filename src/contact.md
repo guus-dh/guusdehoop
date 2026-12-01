@@ -1,6 +1,6 @@
 ---
 title: contact
-cover: test/600.jpg
+cover: projects/image-3.jpg
 coverPosition: center
 ---
 Guus de Hoop<br>

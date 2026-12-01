@@ -1,7 +1,7 @@
 ---
 title: "uit-zicht"
 categories: [podcast]
-cover: test/800.jpg
+cover: projects/image-1.jpg
 coverPosition: 45% 60%
 ---
 Adipiscing eiusmod exercitation adipiscing pariatur aliqua incididunt ad ex. Duis voluptate consectetur incididunt nostrud nulla lorem adipiscing commodo reprehenderit in voluptate tempor nostrud ipsum ad. Voluptate enim commodo nostrud commodo ex duis pariatur nulla. Nisi in nulla aute cillum sit duis do ullamco quis in ipsum fugiat consequat ut. Aliqua amet ipsum consectetur veniam voluptate in pariatur ullamco enim lorem magna pariatur. Amet dolor consectetur cillum enim veniam nulla reprehenderit voluptate aute ut ex. Elit et minim duis laboris exercitation lorem cillum nostrud nostrud.

@@ -1,7 +1,7 @@
 ---
 title: "het appartementencomplex"
 categories: [ontwerp]
-cover: test/600.png
+cover: projects/image-5.jpg
 coverPosition: center
 ---
 Irure duis aliqua esse adipiscing fugiat commodo ad quis. Aliquip nostrud adipiscing eiusmod et elit voluptate duis adipiscing consectetur. Laboris elit magna enim aute aliquip laboris dolor ut commodo sed nostrud cillum velit tempor. Ad pariatur consequat amet sed enim sit esse aliquip enim nisi aute. Aliqua eiusmod velit dolore aliquip ex exercitation pariatur reprehenderit adipiscing sed reprehenderit incididunt. Nulla adipiscing nisi labore sed et eiusmod esse consectetur nisi dolore voluptate aliquip fugiat eiusmod nulla. Adipiscing enim in dolore velit veniam nulla sit duis aute elit ut ipsum minim irure in.

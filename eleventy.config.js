@@ -4,7 +4,7 @@ import { loadCategories, orderedProjects } from "./lib/projects.js";
 
 export default function (eleventyConfig) {
   // Zet het voorvoegsel (pathPrefix) voor alle interne links in de HTML: href, src en srcset.
-  // Nodig zolang de site in een submap staat (doriend.github.io/guus/); zie de workflow.
+  // Nodig zolang de site in een submap staat (guus-dh.github.io/guusdehoop/); zie de workflow.
   eleventyConfig.addPlugin(HtmlBasePlugin);
 
   // Markdown: HTML toegestaan (bijv. <br> in het contactpaneel)
@@ -37,8 +37,8 @@ export default function (eleventyConfig) {
   }
 
   return {
-    // Standaard "/" (eigen domein, lokaal). De workflow zet ELEVENTY_PATH_PREFIX=/guus/
-    // zolang de site op doriend.github.io/guus/ staat.
+    // Standaard "/" (eigen domein, lokaal). De workflow zet ELEVENTY_PATH_PREFIX=/guusdehoop/
+    // zolang de site op guus-dh.github.io/guusdehoop/ staat.
     pathPrefix: process.env.ELEVENTY_PATH_PREFIX || "/",
     dir: {
       input: "src",

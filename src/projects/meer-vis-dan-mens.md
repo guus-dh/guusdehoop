@@ -1,7 +1,7 @@
 ---
 title: "meer vis dan mens"
 categories: [podcast]
-cover: test/800.jpg
+cover: projects/image-2.jpg
 coverPosition: 60% center
 ---
 Amet voluptate ut dolor aute adipiscing cillum nostrud amet magna sit. Exercitation voluptate sed lorem laboris consectetur ad fugiat reprehenderit ea. Veniam esse quis sit sed nulla aliqua do irure velit fugiat commodo aliqua aute aute voluptate. Dolore amet aute et dolore aliqua consequat sed et quis aliquip nostrud. Sed pariatur ipsum esse minim consectetur irure cillum dolor consectetur elit. Et nostrud aliquip ex ad adipiscing consequat ipsum duis nostrud sit do laboris fugiat labore elit. Cillum ea ut sed nulla voluptate nostrud veniam et aliqua.

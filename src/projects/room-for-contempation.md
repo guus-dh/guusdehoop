@@ -1,7 +1,7 @@
 ---
 title: "room for contempation"
 categories: [ontwerp]
-cover: test/900.png
+cover: projects/image-1.jpg
 coverPosition: 60% center
 ---
 Consectetur ad enim aliqua ipsum consectetur nisi velit adipiscing nisi. Incididunt ut elit reprehenderit consequat veniam exercitation aute minim tempor commodo consectetur. Commodo magna sed cillum voluptate fugiat sed esse minim lorem irure commodo esse. In ad irure veniam minim minim ex commodo ut ullamco ad voluptate consequat.

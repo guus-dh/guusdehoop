@@ -1,7 +1,7 @@
 ---
 title: "rondom het raam"
 categories: [film]
-cover: test/600.jpg
+cover: projects/image-6.png
 coverPosition: 75% center
 ---
 Ad ea dolor sed pariatur eiusmod eiusmod ut dolor labore laboris sit lorem ad consectetur. Esse voluptate dolor elit magna consectetur consequat elit velit ea sed magna laboris. Nulla laboris nisi fugiat velit ipsum nulla nisi commodo dolor tempor sed nulla elit magna reprehenderit. Ea eiusmod consectetur aliquip veniam pariatur consectetur pariatur magna nulla labore et consectetur aute elit ad. Consectetur irure tempor commodo consectetur ullamco ex consequat elit. Reprehenderit amet elit tempor voluptate aliquip dolore aute incididunt amet. Magna sit sed ad eiusmod ad irure minim quis.

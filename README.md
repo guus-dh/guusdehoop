@@ -7,7 +7,7 @@ daar automatisch de website van.
 Alles in deze handleiding kun je doen op **github.com**, in je browser. Je hoeft
 niets te installeren.
 
-De site staat online op **https://doriend.github.io/guus/**. Na elke wijziging
+De site staat online op **https://guus-dh.github.io/guusdehoop/**. Na elke wijziging
 bouwt GitHub de site automatisch opnieuw; binnen een paar minuten staat je
 wijziging online.
 
@@ -241,8 +241,9 @@ cover: projects/waterkabinet/cover.jpg
   `Waterkabinet maquette.JPG`.
 - Hoofdletters tellen mee: `Cover.jpg` is iets anders dan `cover.jpg`.
 
-> De foto's die nu op de site staan zijn testfoto's uit `src/assets/img/test/`.
-> Vervang ze per project door echte foto's.
+> De foto's op de site staan nu nog willekeurig verdeeld over de projecten. Ze staan
+> in `src/assets/img/projects/`. Zet per project de juiste foto bij `cover:` en
+> `slides:`, en controleer de `alt:`-beschrijvingen: dat zijn nog concepten.
 
 ---
 
@@ -413,7 +414,7 @@ npm run build    # bouwt de site naar _site/
   `main`. Zet in de repository bij **Settings → Pages → Build and deployment** de
   *Source* op **GitHub Actions**. Een eigen domein stel je daar ook in
   (*Custom domain*); een `CNAME`-bestand is bij publiceren via Actions niet nodig.
-- Zolang de site op `doriend.github.io/guus/` staat, zet de workflow
-  `ELEVENTY_PATH_PREFIX: /guus/`. Eleventy (`HtmlBasePlugin`) zet dan `/guus/` voor alle
+- Zolang de site op `guus-dh.github.io/guusdehoop/` staat, zet de workflow
+  `ELEVENTY_PATH_PREFIX: /guusdehoop/`. Eleventy (`HtmlBasePlugin`) zet dan `/guusdehoop/` voor alle
   interne links. **Haal die regel uit de workflow weg zodra het eigen domein werkt**,
   anders verwijzen CSS en foto's naar een map die niet bestaat.
