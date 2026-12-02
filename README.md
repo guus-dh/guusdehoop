@@ -26,6 +26,8 @@ wijziging online.
 9. [De contacttekst aanpassen](#9-de-contacttekst-aanpassen)
 10. [Schrijfregels: zo voorkom je fouten](#10-schrijfregels-zo-voorkom-je-fouten)
 11. [Er gaat iets mis: foutmeldingen](#11-er-gaat-iets-mis-foutmeldingen)
+12. [Werken op je eigen computer: opslaan en publiceren](#12-werken-op-je-eigen-computer-opslaan-en-publiceren)
+13. [Werken met een AI-assistent](#13-werken-met-een-ai-assistent)
 
 ---
 
@@ -388,6 +390,79 @@ op de site te zien is. Dat is prima als je het project bewust hebt verborgen.
 
 **Kom je er niet uit?** Maak de laatste wijziging ongedaan: ga naar het bestand,
 klik op **History**, open de vorige versie en neem de oude tekst over.
+
+---
+
+## 12. Werken op je eigen computer: opslaan en publiceren
+
+Werk je niet op github.com maar in een map op je eigen computer (bijvoorbeeld samen
+met een AI-assistent), dan moet je je wijzigingen zelf naar GitHub sturen. Dat gaat
+in twee stappen:
+
+- **Commit**: je legt je wijzigingen vast, met een korte omschrijving.
+- **Push**: je stuurt die vastgelegde wijzigingen naar GitHub. Daarna bouwt GitHub de
+  site opnieuw en staat je wijziging na een paar minuten online.
+
+### Eenmalig: de site op je computer zetten
+
+1. Installeer [GitHub Desktop](https://desktop.github.com/) en log in met je
+   GitHub-account.
+2. Kies **File → Clone repository**, zoek `guus-dh/guusdehoop` en klik op **Clone**.
+   De map met de site staat nu op je computer.
+
+### Met GitHub Desktop (makkelijkst)
+
+1. **Haal eerst de nieuwste versie op**: klik bovenaan op **Fetch origin**. Staat er
+   daarna **Pull origin**, klik daar dan op. Doe dit altijd voordat je begint, zeker
+   als je ook weleens op github.com iets aanpast.
+2. Maak je wijzigingen (zelf of met een AI-assistent).
+3. In GitHub Desktop zie je links welke bestanden zijn veranderd. Klik erop om te zien
+   wat er precies anders is. Haal het vinkje weg bij bestanden die niet mee moeten.
+4. Typ linksonder bij **Summary** een korte omschrijving, bijvoorbeeld
+   `Project waterkabinet toegevoegd`, en klik op **Commit to main**.
+5. Klik bovenaan op **Push origin**.
+6. Kijk na een paar minuten of het gelukt is (🟡 / ✅ / ❌, zie
+   [hoofdstuk 2](#2-een-bestand-aanpassen-op-github)).
+
+### Met de terminal
+
+```bash
+git pull                                       # eerst de nieuwste versie ophalen
+git status                                     # zien wat er veranderd is
+git add -A                                     # alle wijzigingen klaarzetten
+git commit -m "Project waterkabinet toegevoegd"  # vastleggen met omschrijving
+git push                                       # naar GitHub sturen
+```
+
+### Tips
+
+- **Eén onderwerp per commit**, met een omschrijving die zegt wat je deed. Dan kun je
+  later makkelijk terugvinden (of terugdraaien) wat er veranderde.
+- **Push geweigerd?** Zie je iets als `rejected` of `fetch first`, dan staat er op
+  GitHub een nieuwere versie (bijvoorbeeld door een wijziging via github.com). Haal die
+  eerst op (**Pull origin** of `git pull`) en push daarna opnieuw.
+- **Melding over een conflict?** Dan is hetzelfde stuk tekst op twee plekken anders
+  aangepast. Stop en vraag hulp; los dit niet op goed geluk op.
+
+---
+
+## 13. Werken met een AI-assistent
+
+Werk je met een AI-assistent die in deze map kan werken (bijvoorbeeld Claude Code,
+Cursor of GitHub Copilot)? Dan kun je gewoon vragen wat je wilt, bijvoorbeeld:
+
+- *"Voeg een nieuw project toe: Stadsbeek, categorie onderzoek, na waterkabinet."*
+- *"Zet ergens bovenaan."*
+- *"Verberg het project close watch."*
+- *"Zet deze drie foto's als carrousel bij uit-zicht."*
+
+De assistent volgt dan vaste instructies voor deze site (in
+`.claude/skills/projecten/SKILL.md`; andere assistenten vinden die via `AGENTS.md`). Hij
+vraagt zelf naar wat ontbreekt, zoals de tekst, de categorie, de foto's en een korte
+beschrijving per foto, verzint geen teksten en controleert of de site nog gebouwd kan
+worden. Kijk na afloop altijd even of het resultaat klopt, en stuur de wijzigingen
+daarna naar GitHub (zie [hoofdstuk 12](#12-werken-op-je-eigen-computer-opslaan-en-publiceren)).
+De assistent kan dat ook voor je doen; hij vraagt dan eerst of het mag.
 
 ---
 
