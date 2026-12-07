@@ -211,7 +211,11 @@ function initAccordion(accordion) {
 
   panels.forEach((panel, index) => {
     toggleOf(panel).addEventListener("click", () => {
-      if (window.location.hash !== `#${panel.id}`) history.pushState(null, "", `#${panel.id}`);
+      // Het adres verandert niet bij een klik, zodat een heropend tabblad altijd bij contact
+      // begint. Een eventuele #naam van een gedeelde link halen we weg.
+      if (window.location.hash) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
       open(index, { scroll: true });
     });
   });
@@ -239,12 +243,16 @@ function initAccordion(accordion) {
   });
   window.addEventListener("wheel", onWheel, { passive: false });
   window.addEventListener("hashchange", openFromHash);
-  window.addEventListener("popstate", openFromHash);
   mobile.addEventListener("change", () => open(current));
 
   if (filter) filter.hidden = false;
   if (scrollPrev) scrollPrev.hidden = false;
   if (scrollNext) scrollNext.hidden = false;
+
+  // Altijd beginnen bij contact (of bij het project uit een gedeelde link #naam):
+  // de browser mag de oude scrollpositie niet terugzetten.
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (!window.location.hash) window.scrollTo(0, 0);
 
   openFromHash();
 }

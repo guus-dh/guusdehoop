@@ -19,6 +19,24 @@
   }
 }
 
+/*
+  Onder elkaar (mobiel, zonder JavaScript): het contactpaneel loopt door tot boven aan de
+  pagina, zodat de foto achter het logo ligt in plaats van een lege balk.
+*/
+.c-panel.-contact {
+  padding-block-start: 6rem;
+
+  @media (width >= 641px) {
+    .-enhanced & {
+      padding-block-start: 0;
+    }
+  }
+
+  @media print {
+    padding-block-start: 0;
+  }
+}
+
 /* Achtergrondfoto */
 .c-panel__cover {
   position: absolute;
@@ -71,7 +89,7 @@
   flex: 1;
   font-size: 1.84rem;
   font-weight: 600;
-  letter-spacing: -0.01em;
+  letter-spacing: 0.03em;
   color: var(--typographyColor);
 }
 

@@ -6,7 +6,6 @@
 */
 .c-accordion {
   display: block;
-  padding-block-start: 6rem; /* ruimte voor het logo */
 }
 
 @media (width >= 641px) {
@@ -31,13 +30,6 @@
         100%,
         calc((var(--visible-count, var(--panel-count)) + 1) * var(--panel-width) + var(--panel-open-min))
       );
-      padding-block-start: 0;
     }
-  }
-}
-
-@media print {
-  .c-accordion {
-    padding: 0;
   }
 }

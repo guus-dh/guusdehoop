@@ -70,7 +70,7 @@
     transform: translateX(calc(var(--carousel-height) * var(--offset, 0) * -1));
   }
 
-  /* Aanraakschermen en mobiel: zichtbare pijlen */
+  /* Vorige/volgende: zichtbare pijlen, op elk scherm */
   & .c-carousel__nav {
     all: unset;
     position: absolute;
@@ -114,26 +114,16 @@
   }
 }
 
-/* Desktop met muis: onzichtbare linker- en rechterhelft met pijlcursor */
-@media (width >= 641px) and (hover: hover) {
-  .-enhanced .c-carousel__nav {
-    inset-block: 0;
-    translate: none;
-    width: 50%;
-    height: auto;
+/*
+  Desktop: hogere foto's. De hoogte wordt ook begrensd door de beschikbare breedte
+  (100cqi gedeeld door de breedste verhouding), zodat ook de breedste foto nooit
+  wordt afgesneden. De pijlen zijn op elk scherm dezelfde, altijd zichtbare pijlen.
+*/
+@media (width >= 641px) {
+  .c-carousel {
+    --carousel-height: min(55vh, 52rem, calc(100cqi / var(--max-ratio)));
 
-    &.-prev,
-    &.-next {
-      background-image: none;
-    }
-
-    &.-prev {
-      cursor: var(--cursor-prev);
-    }
-
-    &.-next {
-      cursor: var(--cursor-next);
-    }
+    container-type: inline-size;
   }
 }
 
