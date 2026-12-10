@@ -32,7 +32,8 @@
   /* Panelen */
   /* Gesloten strook op desktop, tevens de klikbare kop: minimaal 45px breed (WCAG-doelgrootte) */
   --panel-width: clamp(4.5rem, calc((100vw - 56rem) / 15), 6.4rem);
-  --panel-open-min: 56rem; /* minimale extra breedte van het open paneel */
+  /* Minimale extra breedte van het open paneel: groeit mee op grote schermen (45% van de breedte) */
+  --panel-open-min: max(56rem, 45vw);
   --panel-head-height: 6.4rem; /* kop op mobiel */
   --panel-top: 6.6rem; /* ruimte boven de inhoud voor logo en filter */
   --gutter: clamp(1.6rem, 4vw, 4.8rem);

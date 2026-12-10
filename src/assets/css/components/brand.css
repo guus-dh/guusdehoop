@@ -20,21 +20,6 @@
   }
 }
 
-/* Mobiel: ligt over de foto van het contactpaneel, met dezelfde achtergrond als de filterbalk */
-@media (width <= 640px) {
-  .c-brand {
-    background: var(--overlayBg);
-    backdrop-filter: blur(6px);
-  }
-}
-
-@media (width >= 641px) {
-  .-enhanced .c-brand {
-    position: fixed;
-    inset-block-start: calc(1.2rem + env(safe-area-inset-top, 0px));
-  }
-}
-
 @media print {
   .c-brand {
     position: static;

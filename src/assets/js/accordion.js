@@ -61,12 +61,21 @@ function initAccordion(accordion) {
     }, PANEL_TRANSITION_MS + 60);
   }
 
+  // --panel-open-min is een CSS-berekening (bijv. max(56rem, 45vw)): meet hem in pixels.
+  function measureOpenMin() {
+    const probe = document.createElement("div");
+    probe.style.cssText = "position:absolute;visibility:hidden;width:var(--panel-open-min)";
+    document.body.append(probe);
+    const width = probe.getBoundingClientRect().width;
+    probe.remove();
+    return width || 560;
+  }
+
   // Berekent waar het paneel na de animatie staat en scrolt alleen als het (deels) buiten beeld valt.
   function scrollPanelIntoView(panel, visible) {
     const heading = panel.querySelector(".c-panel__heading");
     const panelWidth = heading.getBoundingClientRect().width || 64;
-    const rem = parseFloat(getComputedStyle(root).fontSize);
-    const openMin = parseFloat(getComputedStyle(root).getPropertyValue("--panel-open-min")) * rem || 560;
+    const openMin = measureOpenMin();
     const viewport = window.innerWidth;
     const count = visible.length;
 
@@ -120,7 +129,22 @@ function initAccordion(accordion) {
     open(index, { scroll: true });
   }
 
-  /* Links naar een paneel (#naam) */
+  /* Alles dicht (alleen op mobiel) */
+
+  function closeAll() {
+    panels.forEach((panel) => {
+      panel.classList.remove("-open");
+      toggleOf(panel).setAttribute("aria-expanded", "false");
+    });
+  }
+
+  function clearHash() {
+    if (window.location.hash) {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  }
+
+  /* Links naar een paneel (#naam) binnen de pagina, bijv. het logo (#contact) */
 
   function indexFromHash() {
     let id = decodeURIComponent(window.location.hash.slice(1));
@@ -211,10 +235,11 @@ function initAccordion(accordion) {
 
   panels.forEach((panel, index) => {
     toggleOf(panel).addEventListener("click", () => {
-      // Het adres verandert niet bij een klik, zodat een heropend tabblad altijd bij contact
-      // begint. Een eventuele #naam van een gedeelde link halen we weg.
-      if (window.location.hash) {
-        history.replaceState(null, "", window.location.pathname + window.location.search);
+      clearHash();
+      // Mobiel: een open project klik je weer dicht. Desktop: er blijft altijd één open.
+      if (mobile.matches && panel.classList.contains("-open")) {
+        closeAll();
+        return;
       }
       open(index, { scroll: true });
     });
@@ -249,10 +274,38 @@ function initAccordion(accordion) {
   if (scrollPrev) scrollPrev.hidden = false;
   if (scrollNext) scrollNext.hidden = false;
 
-  // Altijd beginnen bij contact (of bij het project uit een gedeelde link #naam):
-  // de browser mag de oude scrollpositie niet terugzetten.
-  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-  if (!window.location.hash) window.scrollTo(0, 0);
+  /*
+    Altijd beginnen bij contact, ook als er nog een #naam in het adres staat (Safari vult
+    bij het typen vaak een eerder bezocht adres mét #naam aan) en ook als de browser de
+    oude scrollpositie wil terugzetten (bij herladen, of bij terug/vooruit uit de cache).
+  */
+  let userScrolled = false;
+  const markUserScroll = () => {
+    userScrolled = true;
+  };
+  ["wheel", "pointerdown", "keydown", "touchstart"].forEach((type) =>
+    window.addEventListener(type, markUserScroll, { once: true, passive: true })
+  );
 
-  openFromHash();
+  function startAtContact() {
+    clearHash();
+    panels.forEach((panel) => {
+      panel.hidden = false;
+    });
+    setPressed(ALL);
+    open(0);
+    window.scrollTo(0, 0);
+  }
+
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  startAtContact();
+
+  // Zet de browser na het laden toch nog een oude positie terug, dan weer naar het begin,
+  // tenzij de bezoeker zelf al aan het scrollen is.
+  window.addEventListener("load", () => {
+    if (!userScrolled) window.scrollTo(0, 0);
+  });
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted) startAtContact();
+  });
 }

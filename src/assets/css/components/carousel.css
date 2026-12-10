@@ -115,15 +115,19 @@
 }
 
 /*
-  Desktop: hogere foto's. De hoogte wordt ook begrensd door de beschikbare breedte
-  (100cqi gedeeld door de breedste verhouding), zodat ook de breedste foto nooit
-  wordt afgesneden. De pijlen zijn op elk scherm dezelfde, altijd zichtbare pijlen.
+  Desktop: hogere foto's. De hoogte wordt ook begrensd door de breedte die de inhoud van
+  een open paneel minimaal heeft (open paneel min. + strook - 2x padding), gedeeld door de
+  breedste verhouding. Zo past de breedste foto altijd, en is de carrousel bij elke
+  filterkeuze even hoog (ook als het open paneel na filteren breder wordt).
+  De pijlen zijn op elk scherm dezelfde, altijd zichtbare pijlen.
 */
 @media (width >= 641px) {
   .c-carousel {
-    --carousel-height: min(55vh, 52rem, calc(100cqi / var(--max-ratio)));
-
-    container-type: inline-size;
+    --carousel-height: min(
+      55vh,
+      52rem,
+      calc((var(--panel-open-min) + var(--panel-width) - 2 * var(--content-padding)) / var(--max-ratio))
+    );
   }
 }
 
