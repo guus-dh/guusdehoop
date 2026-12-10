@@ -171,7 +171,8 @@ volgorde als genummerde lijst van titels.
 
 `src/_data/projectCategories.json`: elk item heeft `slug` (gebruikt in projecten),
 `label` (tekst op de site) en `color` (kleurcode zoals `#3cc8ff`). De volgorde van de
-lijst is de volgorde van de filterknoppen. Verander je een `slug`, pas die dan ook aan
+lijst is de volgorde van de filterknoppen. Werk bij een nieuwe of hernoemde categorie ook de lijst onder
+*Categorieën* in `voor-claude.md` bij (instructies voor Claude in de browser). Verander je een `slug`, pas die dan ook aan
 in alle projecten die hem gebruiken (zoek in `src/projects/`).
 
 ## Controleren

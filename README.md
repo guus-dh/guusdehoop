@@ -28,6 +28,7 @@ wijziging online.
 11. [Er gaat iets mis: foutmeldingen](#11-er-gaat-iets-mis-foutmeldingen)
 12. [Werken op je eigen computer: opslaan en publiceren](#12-werken-op-je-eigen-computer-opslaan-en-publiceren)
 13. [Werken met een AI-assistent](#13-werken-met-een-ai-assistent)
+14. [Een project toevoegen met Claude (gratis)](#14-een-project-toevoegen-met-claude-gratis)
 
 ---
 
@@ -335,6 +336,9 @@ achter de regel die erboven staat (de laatste regel heeft geen komma).
 
 **Volgorde:** de volgorde van deze lijst is de volgorde van de filterknoppen.
 
+**Let op:** zet een nieuwe of hernoemde categorie ook in `voor-claude.md` (onder
+*Categorieën*), anders kent Claude die niet.
+
 > Verander je een `slug`, pas hem dan ook aan in alle projecten die hem gebruiken.
 > Anders geeft de site een foutmelding die precies zegt welk project het is.
 
@@ -476,6 +480,77 @@ beschrijving per foto, verzint geen teksten en controleert of de site nog gebouw
 worden. Kijk na afloop altijd even of het resultaat klopt, en stuur de wijzigingen
 daarna naar GitHub (zie [hoofdstuk 12](#12-werken-op-je-eigen-computer-opslaan-en-publiceren)).
 De assistent kan dat ook voor je doen, maar vraagt dan eerst of het mag.
+
+---
+
+## 14. Een project toevoegen met Claude (gratis)
+
+Met de gratis versie van [Claude](https://claude.ai) kun je je projecten laten
+voorbereiden: Claude schrijft de bestanden, jij zet ze op GitHub. Claude kan zelf niet in
+de site kijken en onthoudt niets tussen gesprekken. Daarom geef je Claude aan het begin
+van elk gesprek de instructies van deze site.
+
+### Stap 1: start een gesprek met de instructies
+
+1. Open op GitHub het bestand `voor-claude.md` (in de hoofdmap).
+2. Klik rechtsboven op het **kopieer-icoon** (*Copy raw file*).
+3. Start op [claude.ai](https://claude.ai) een nieuw gesprek, plak de tekst en verstuur.
+4. Claude vraagt wat je wilt doen.
+
+> **Tip:** heb je in Claude de mogelijkheid om een *Project* te maken, plak de tekst dan
+> één keer bij de instructies van dat project. Elk gesprek in dat project kent de
+> instructies dan al.
+
+### Stap 2: vertel wat je wilt
+
+Bijvoorbeeld:
+
+- *"Ik wil een nieuw project toevoegen."*
+- *"Pas de tekst van waterkabinet aan."*
+- *"Zet ergens bovenaan."*
+- *"Verberg het project close watch."*
+
+Claude vraagt dan in één keer naar alles wat nodig is: titel, categorie, de soort project
+(alleen tekst, carrousel met vaste tekst, of carrousel met tekst per foto), de tekst, de
+foto's en de plek in de volgorde.
+
+- **Foto's:** upload ze gewoon in het gesprek. Claude kan ze bekijken en stelt zelf een
+  beschrijving per foto voor (`alt`) en kiest welk deel van de achtergrondfoto zichtbaar
+  blijft. Controleer die voorstellen.
+- **Volgorde:** Claude kan de huidige volgorde niet zien. Open op GitHub
+  `src/_data/projectOrder.json`, kopieer de inhoud (*Copy raw file*) en plak die in het
+  gesprek.
+- **Bestaande tekst aanpassen:** plak de huidige inhoud van het projectbestand in het
+  gesprek, op dezelfde manier.
+
+### Stap 3: zet het resultaat op GitHub
+
+Claude antwoordt altijd met dezelfde vijf onderdelen. Werk ze van boven naar beneden af:
+
+1. **Foto's uploaden:** hernoem de foto's op je computer zoals Claude aangeeft, zet ze in
+   een map met de projectnaam en sleep die map naar `src/assets/img/projects/` (zie
+   [hoofdstuk 6](#6-fotos-toevoegen)).
+2. **Projectbestand:** maak in `src/projects/` een nieuw bestand met de naam die Claude
+   geeft, en plak de inhoud (zie [hoofdstuk 3](#3-een-project-toevoegen)). Gebruik de
+   kopieerknop rechtsboven het codeblok in Claude, zodat je precies alles meeneemt.
+3. **Volgorde:** open `src/_data/projectOrder.json`, klik op het potloodje, selecteer
+   alles, en vervang het door wat Claude gaf.
+4. **Op GitHub zetten:** bij elke stap **Commit changes**, en na een paar minuten kijken of
+   er een ✅ staat (zie [hoofdstuk 2](#2-een-bestand-aanpassen-op-github)).
+5. **Controleren:** kijk op de site of de tekst, de foto's en de beschrijvingen kloppen.
+
+### Ging er iets mis?
+
+Staat er een ❌, kopieer dan de rode foutmelding uit het tabblad **Actions** (zie
+[hoofdstuk 11](#11-er-gaat-iets-mis-foutmeldingen)) en plak die in hetzelfde gesprek.
+Claude legt uit wat er mis is en geeft het verbeterde bestand.
+
+### Goed om te weten
+
+- De gratis versie heeft een limiet per dag. Voor af en toe een project is dat ruim
+  genoeg; veel grote foto's in één gesprek gebruiken die limiet sneller op.
+- Claude verzint geen teksten, maar kan wel helpen met formuleren als je daarom vraagt.
+  Lees altijd na wat er op de site komt.
 
 ---
 

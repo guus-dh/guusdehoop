@@ -42,7 +42,7 @@
       gap: 0.8rem;
     }
 
-    /* Verticale tekst: breedte en regelhoogte iets ruimer dan de letter, anders valt hij buiten zijn vak */
+    /* Verticale tekst: breedte en regelhoogte iets ruimer dan de letter, anders valt de tekst buiten het vak */
     & .c-tags__label {
       width: 1.8rem;
       line-height: 1.8rem;
