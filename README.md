@@ -41,6 +41,7 @@ Je hebt alleen deze bestanden en mappen nodig:
 | De volgorde van de projecten op de site | `src/_data/projectOrder.json` |
 | De categorieën en hun kleuren (ontwerp, onderzoek, …) | `src/_data/projectCategories.json` |
 | De tekst van het contactpaneel | `src/contact.md` |
+| Voorbeelden om te kopiëren (staan niet op de site) | `voorbeelden/` |
 | Foto's | `src/assets/img/` |
 
 Al het andere (de opmaak en de werking van de site) hoef je niet aan te raken.
@@ -95,6 +96,18 @@ De naam komt ook in de link naar het project: `…/#waterkabinet`.
 Zie [6. Foto's toevoegen](#6-fotos-toevoegen).
 
 ### Stap 3: maak het projectbestand
+
+> **Tip:** in de map `voorbeelden/` staan drie kant-en-klare voorbeelden die je kunt
+> kopiëren. Ze staan niet op de site.
+>
+> | Bestand | Soort project |
+> |---|---|
+> | `1-alleen-tekst.md` | alleen tekst, geen carrousel |
+> | `2-carrousel-vaste-tekst.md` | foto's in een carrousel, de tekst blijft staan |
+> | `3-carrousel-wisselende-tekst.md` | foto's in een carrousel, de tekst wisselt mee met de foto |
+>
+> Open het voorbeeld, klik rechtsboven op het **kopieer-icoon** (*Copy raw file*) en plak
+> de inhoud in je nieuwe bestand.
 
 1. Ga naar de map `src/projects/`.
 2. Klik op **Add file** → **Create new file**.

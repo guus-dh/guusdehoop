@@ -8,7 +8,9 @@
   1rem = 10px (html { font-size: 62.5% }, zie elements.css)
 */
 :root {
-  color-scheme: light dark;
+  /* De site is altijd donker. Zo past de browser zelf geen "automatische donkere modus" toe
+     (Samsung Internet maakte anders wit grijs en geel oker). */
+  color-scheme: dark;
 
   /* Kleuren */
   --primaryColor: #002fa7;

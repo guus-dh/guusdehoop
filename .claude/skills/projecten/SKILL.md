@@ -23,6 +23,7 @@ de volgorde, categorieën, de contacttekst en foto's. Raak de opmaak en werking
 | Categorieën met kleur (filterknoppen) | `src/_data/projectCategories.json` |
 | Contactpaneel (altijd eerste paneel) | `src/contact.md` |
 | Foto's | `src/assets/img/projects/` |
+| Voorbeelden per soort project (niet op de site) | `voorbeelden/` |
 
 Lees `src/_data/projectCategories.json` en `src/_data/projectOrder.json` altijd eerst,
 zodat je de bestaande categorieën en de huidige volgorde kent.
@@ -78,6 +79,20 @@ Doe dan:
 4. **Controleren.**
 
 ### Sjabloon
+
+Er zijn drie soorten projecten. Vraag Guus welke het wordt, en neem het bijbehorende
+voorbeeld uit `voorbeelden/` als basis (die bestanden bevatten ook uitleg als commentaar):
+
+| Soort | Voorbeeld |
+|---|---|
+| Alleen tekst | `voorbeelden/1-alleen-tekst.md` |
+| Carrousel, tekst blijft staan | `voorbeelden/2-carrousel-vaste-tekst.md` |
+| Carrousel, tekst wisselt mee met de foto | `voorbeelden/3-carrousel-wisselende-tekst.md` |
+
+De uitlegregels met `#` mogen in het nieuwe bestand blijven staan of weg; laat ze weg tenzij
+Guus ze wil houden. Zet nooit een bestand uit `voorbeelden/` in `src/projects/` zonder de
+waarden aan te passen.
+
 
 ```markdown
 ---
