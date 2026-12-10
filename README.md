@@ -398,7 +398,7 @@ dus niets kapot. Je ziet wel een rood kruisje (❌) bij je laatste wijziging.
 | `Having trouble reading front matter from template ./src/projects/hoe-samen.md` met `bad indentation` of `missed comma` en een regelnummer | Iets klopt niet tussen de twee `---` van dat project: vaak een titel zonder aanhalingstekens, een vergeten `]` of verkeerd inspringen. | Kijk op het genoemde regelnummer (het eerste getal tussen haakjes). |
 
 Een melding die begint met `[let op]` is geen fout: de site wordt gewoon gebouwd.
-Hij betekent dat er een projectbestand is dat niet in de volgorde staat, en dus niet
+Die melding betekent dat er een projectbestand is dat niet in de volgorde staat, en dus niet
 op de site te zien is. Dat is prima als je het project bewust hebt verborgen.
 
 **Kom je er niet uit?** Maak de laatste wijziging ongedaan: ga naar het bestand,
@@ -470,12 +470,12 @@ Cursor of GitHub Copilot)? Dan kun je gewoon vragen wat je wilt, bijvoorbeeld:
 - *"Zet deze drie foto's als carrousel bij uit-zicht."*
 
 De assistent volgt dan vaste instructies voor deze site (in
-`.claude/skills/projecten/SKILL.md`; andere assistenten vinden die via `AGENTS.md`). Hij
-vraagt zelf naar wat ontbreekt, zoals de tekst, de categorie, de foto's en een korte
+`.claude/skills/projecten/SKILL.md`; andere assistenten vinden die via `AGENTS.md`). De
+assistent vraagt zelf naar wat ontbreekt, zoals de tekst, de categorie, de foto's en een korte
 beschrijving per foto, verzint geen teksten en controleert of de site nog gebouwd kan
 worden. Kijk na afloop altijd even of het resultaat klopt, en stuur de wijzigingen
 daarna naar GitHub (zie [hoofdstuk 12](#12-werken-op-je-eigen-computer-opslaan-en-publiceren)).
-De assistent kan dat ook voor je doen; hij vraagt dan eerst of het mag.
+De assistent kan dat ook voor je doen, maar vraagt dan eerst of het mag.
 
 ---
 

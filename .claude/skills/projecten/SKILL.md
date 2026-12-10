@@ -182,7 +182,7 @@ Voer, als je opdrachten kunt uitvoeren, de build uit:
 npm run build
 ```
 
-- Eindigt hij met `Wrote 1 file`: gelukt.
+- Eindigt de build met `Wrote 1 file`: gelukt.
 - Een melding met `De site kan niet gebouwd worden` of `Afbeelding niet gevonden` is in
   het Nederlands en zegt precies wat er mis is. Los het op en bouw opnieuw.
 - `Having trouble parsing data file` = fout in een `.json`-bestand (vaak een komma).

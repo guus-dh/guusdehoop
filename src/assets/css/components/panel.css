@@ -111,6 +111,13 @@
   &::-webkit-scrollbar {
     display: none;
   }
+
+  /* Focusbaar als de tekst kan scrollen (tabindex via het script) */
+  &:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: -4px;
+    box-shadow: var(--focus-ring-edge);
+  }
 }
 
 /* --text-width staat op het paneel, zodat zowel de tekst als het verloop (::after) hem kunnen gebruiken */
